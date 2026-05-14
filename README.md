@@ -42,7 +42,7 @@ The analysis focuses on identifying major predictors of heart disease and evalua
 ---
 
 ## Files Included
-- `heart_disease_analysis.ipynb`
+- `heart_disease_risk_prediction_analysis.ipynb`
 - `heart.csv`
 - `requirements.txt`
 
